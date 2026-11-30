@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="220dp"
+    android:height="220dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <!-- Lingkaran luar -->
+    <path
+        android:pathData="M100,15 A85,85 0 1,1 99.9,15 Z"
+        android:strokeWidth="3"
+        android:strokeColor="#2D3748" />
+    <!-- Panah Utara (Merah) -->
+    <path
+        android:fillColor="#D32F2F"
+        android:pathData="M100,20 L110,100 L90,100 Z" />
+    <!-- Panah Selatan (Hitam) -->
+    <path
+        android:fillColor="#2D3748"
+        android:pathData="M100,180 L110,100 L90,100 Z" />
+    <!-- Panah Timur & Barat -->
+    <path
+        android:fillColor="#718096"
+        android:pathData="M180,100 L100,92 L100,108 Z" />
+    <path
+        android:fillColor="#718096"
+        android:pathData="M20,100 L100,92 L100,108 Z" />
+    <!-- Titik Tengah -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:strokeColor="#2D3748"
+        android:strokeWidth="3"
+        android:pathData="M100,92 A8,8 0 1,1 99.9,92 Z" />
+</vector>

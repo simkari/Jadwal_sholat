@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@android:color/white"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:text="Pengaturan Notifikasi"
+        android:textColor="#1F2937"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+    <Switch
+        android:id="@+id/switchSubuh"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingVertical="12dp"
+        android:text="Subuh"
+        android:textColor="#374151"
+        android:textSize="16sp" />
+
+    <Switch
+        android:id="@+id/switchTerbit"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingVertical="12dp"
+        android:text="Terbit"
+        android:textColor="#374151"
+        android:textSize="16sp" />
+
+    <Switch
+        android:id="@+id/switchDhuha"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingVertical="12dp"
+        android:text="Dhuha"
+        android:textColor="#374151"
+        android:textSize="16sp" />
+
+    <Switch
+        android:id="@+id/switchZuhur"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingVertical="12dp"
+        android:text="Zuhur"
+        android:textColor="#374151"
+        android:textSize="16sp" />
+
+    <Switch
+        android:id="@+id/switchAshar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingVertical="12dp"
+        android:text="Ashar"
+        android:textColor="#374151"
+        android:textSize="16sp" />
+
+    <Switch
+        android:id="@+id/switchMaghrib"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingVertical="12dp"
+        android:text="Maghrib"
+        android:textColor="#374151"
+        android:textSize="16sp" />
+
+    <Switch
+        android:id="@+id/switchIsya"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingVertical="12dp"
+        android:text="Isya"
+        android:textColor="#374151"
+        android:textSize="16sp" />
+
+</LinearLayout>
